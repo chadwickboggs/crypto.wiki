@@ -1,1 +1,1 @@
-This page discussions usage of Crypto as a Java Library.
+Usage of Crypto as a Java Library
